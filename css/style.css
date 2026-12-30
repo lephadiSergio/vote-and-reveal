@@ -1,1 +1,393 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --purple: #7928CA;
+    --pink: #FF4FA3;
+    --orange: #FF9F43;
+    --yellow: #FFD166;
+    --blue: #4361EE;
+    --dark: #24133D;
+    --light: #FFF9FF;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+}
+
+.brand {
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--purple);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    font-size: 2rem;
+}
+
+.nav-tag {
+    background: #F0E4FF;
+    color: var(--purple);
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 78vh;
+    padding: 55px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.welcome-badge {
+    display: inline-block;
+    background: #FFE4F1;
+    color: #D63384;
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.7px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(3.5rem, 6vw, 5.7rem);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+.gradient-text {
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink),
+        var(--orange)
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    margin-top: 25px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #756A84;
+    max-width: 490px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 15px 23px;
+    border-radius: 14px;
+    font-size: 0.95rem;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.btn-primary {
+    background: linear-gradient(120deg, var(--purple), var(--pink));
+    color: white;
+    box-shadow: 0 10px 25px #7928CA40;
+}
+
+.btn-secondary {
+    background: white;
+    color: var(--purple);
+    border: 2px solid #E9D9FA;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature > span {
+    font-size: 1.7rem;
+}
+
+.feature strong,
+.feature small {
+    display: block;
+}
+
+.feature strong {
+    font-size: 0.8rem;
+}
+
+.feature small {
+    font-size: 0.7rem;
+    color: #8D8299;
+    margin-top: 3px;
+}
+
+/* QUIZ VISUAL */
+
+.hero-visual {
+    position: relative;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 390px;
+    background: white;
+    padding: 30px;
+    border-radius: 28px;
+    box-shadow: 0 25px 70px #7928CA20;
+    transform: rotate(2deg);
+}
+
+.quiz-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--pink);
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.quiz-card h2 {
+    margin: 25px 0;
+    font-size: 1.65rem;
+    font-weight: 900;
+    line-height: 1.3;
+}
+
+.mock-option {
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 12px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+}
+
+.option-one {
+    background: #FCE4F1;
+    color: #D63384;
+}
+
+.option-two {
+    background: #E9E4FF;
+    color: #7928CA;
+}
+
+.option-three {
+    background: #FFF0D6;
+    color: #D97706;
+}
+
+.card-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.7rem;
+    font-weight: 900;
+    color: var(--purple);
+    letter-spacing: 1px;
+}
+
+/* DECORATIONS */
+
+.visual-circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #FFD166, #FF4FA3);
+    opacity: 0.2;
+}
+
+.circle-two {
+    width: 430px;
+    height: 430px;
+    border: 3px dashed #D9B8FF;
+}
+
+.floating-emoji {
+    position: absolute;
+    z-index: 3;
+    font-size: 2.5rem;
+}
+
+.emoji-one {
+    top: 35px;
+    left: 5%;
+}
+
+.emoji-two {
+    right: 5%;
+    top: 70px;
+}
+
+.emoji-three {
+    bottom: 30px;
+    right: 8%;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #93869F;
+    font-size: 0.8rem;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 7%;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .features {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 420px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .brand {
+        font-size: 1.25rem;
+    }
+
+    .nav-tag {
+        font-size: 0.6rem;
+        padding: 8px 11px;
+    }
+
+    .hero {
+        padding: 35px 5%;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: flex-start;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .quiz-card {
+        padding: 22px;
+    }
+
+    .circle-two {
+        width: 320px;
+        height: 320px;
+    }
+}
